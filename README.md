@@ -122,6 +122,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[TiredVPN Android](https://github.com/tiredvpn/tiredvpn-android)** [OSS] [Experimental] — Android client for its own TiredVPN server/protocol; not a generic Xray share-link importer; no independent security audit established.
 - **[v2RayTun](https://github.com/LXST-CODE/v2RayTun)** [Closed] — Cross-platform Xray/AmneziaWG client for Android/TV, Apple and desktop; official GitHub lists platform-specific releases but is not full application source.
 - **[Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)** [OSS] — Android rule-based tunneling client.
+- **[Mihomet](https://github.com/mihomet/mihomet)** [OSS] — Android 8+ mihomo client with non-root `VpnService` and optional root TProxy modes; official ABI APKs are published on GitHub, not Google Play. Selected Xray/Happ formats are converted to mihomo rather than run as native cores; upstream reports AI-generated code and no independent security audit.
 - **[Exclave](https://github.com/ExclaveNetwork/Exclave)** [OSS] — Android proxy client.
 - **[Hiddify](https://github.com/hiddify/hiddify-app)** [OSS] — Cross-platform client with sing-box-related protocols and subscriptions.
 - **[Karing](https://github.com/KaringX/karing)** [OSS] — Cross-platform routing/proxy utility.
